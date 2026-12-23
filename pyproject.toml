@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openscout-ledger"
+version = "0.1.0"
+description = "A persistent, evidence-first opportunity ledger for research agents."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["mcp>=1.20,<2"]
+
+[project.scripts]
+openscout = "openscout.cli:main"
+openscout-mcp = "openscout.server:main"
+
+[tool.setuptools.packages.find]
+include = ["openscout*"]

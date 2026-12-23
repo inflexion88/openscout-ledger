@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "title": "Example County: workflow modernization RFP (fictional)",
+      "url": "https://example.org/rfp/26-001?utm_source=demo",
+      "text": "FICTIONAL DEMO. Example County requests proposals for records workflow modernization. Proposals due January 25, 2027. Eligible firms must have two relevant project references. Remote delivery is acceptable. No actual contract is offered."
+    },
+    {
+      "title": "Example Foundation: responsible automation grants (fictional)",
+      "url": "https://example.net/grants/automation",
+      "text": "FICTIONAL DEMO. The Example Foundation invites nonprofit applicants. Applications close February 15, 2027. Only registered nonprofits are eligible. This is not a real grant."
+    },
+    {
+      "title": "Duplicate of the county RFP (fictional)",
+      "url": "https://example.org/rfp/26-001?utm_campaign=other#top",
+      "text": "FICTIONAL DEMO. Example County requests proposals for records workflow modernization. Proposals due January 25, 2027. Eligible firms must have two relevant project references. Remote delivery is acceptable. No actual contract is offered."
+    }
+  ]
+}
