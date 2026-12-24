@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/demo.py": {
+      "includeFiles": "{openscout/**,examples/demo-results.json}",
+      "maxDuration": 10
+    }
+  }
+}

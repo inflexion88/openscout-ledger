@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenScout | Research that survives the agent</title>
+<meta name="description" content="Open-source evidence-first opportunity ledger for agents. Try the working demo.">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><a class="brand" href="/"><span class="mark">◎</span> OpenScout <small>v0.1</small></a><a class="github" href="https://github.com/inflexion88/openscout-ledger">Source on GitHub ↗</a></header>
+<main>
+<section class="hero"><span class="tag"><span class="dot"></span> Open source · MIT license</span><h1>Research that survives<br>the agent that started it.</h1><p>Discover with Exa. Keep the evidence, decisions, and ownership in one ledger. Let the next agent pick up exactly where the last left off.</p></section>
+<section class="demo" aria-label="Interactive scenario"><div class="demo-head"><div><div class="eyebrow">Interactive demonstration</div><h2>Two agents. One research ledger.</h2></div><button id="restart" class="secondary">Restart demo ↺</button></div>
+<p class="muted">A fictional opportunity workflow executed by the actual Python/SQLite ledger. No live bids, API credits, or shared hosted database.</p>
+<div class="progress" id="progress" aria-label="Demo progress"></div>
+<div class="stage"><div><div id="number" class="eyebrow"></div><h3 id="stepTitle">Ready to discover?</h3><p id="description">Run the demo to import a sample Exa-format response, then walk through the handoff.</p></div><button id="advance" class="primary">Run demo →</button></div>
+<div id="status" role="status" class="status">No data loaded.</div>
+<div class="workspace"><div><h4>Opportunity ledger <span id="count"></span></h4><div id="rows" class="rows"><p class="muted">Results appear here after discovery.</p></div></div><div class="evidence"><h4>Selected source evidence</h4><div id="details"><p class="muted">Select an opportunity to inspect its source and review history.</p></div></div></div>
+<details class="raw"><summary>Inspect actual ledger response</summary><pre id="raw">Run the demo to view results.</pre></details></section>
+<section class="install"><div><h2>Run it with your agents.</h2><p>Self-hosted CLI and MCP server. Exa handles discovery and source rechecks; SQLite retains the research across sessions. Your own API key stays in your environment.</p><a class="github" href="https://github.com/inflexion88/openscout-ledger#quick-start">Installation and MCP configuration ↗</a></div><pre>git clone https://github.com/inflexion88/openscout-ledger
+cd openscout-ledger
+python -m pip install -e .
+python examples/demo.py</pre></section></main>
+<footer>OpenScout · MIT licensed · <a href="https://github.com/inflexion88/openscout-ledger">GitHub</a> · <a href="https://exa.ai">Powered by Exa for live discovery</a></footer>
+<script src="/app.js" defer></script></body></html>

@@ -34,6 +34,10 @@ flowchart LR
   L --> R[Source snapshots & review history]
 ```
 
+## Public web demo
+
+The Vercel demo runs real ledger operations on fictional inputs, with a fresh isolated SQLite database on every execution. It does not use Exa credits or store shared research data. Use the self-hosted MCP and CLI below for live research.
+
 ## Quick start
 
 Python 3.10+; use a virtual environment. Exa credentials are optional for the
